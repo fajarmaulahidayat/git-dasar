@@ -1,0 +1,8 @@
+# Ignore folder log
+log/
+
+# Ignore file extension.backup (this is backup)
+*.backup
+
+# Ignore ignore.txt (this is ignore)
+ignore.txt
